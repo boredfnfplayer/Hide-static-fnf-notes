@@ -1,0 +1,8 @@
+{
+  "title": "Hide Static Receptors",
+  "description": "Hides player static receptors while keeping moving notes visible.",
+  "author": "Henry",
+  "api_version": "0.8.8",
+  "mod_version": "1.0.0",
+  "license": "CC BY 4.0"
+}
